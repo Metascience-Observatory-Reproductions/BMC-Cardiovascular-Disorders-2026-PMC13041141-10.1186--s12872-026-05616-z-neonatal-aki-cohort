@@ -11,6 +11,10 @@
 
 Amanzholova A, Morenko M, Ashim K, Nigmatullina N, Baigalkanova A, Jaulybayeva E, Bekishev B. "Modifiable risk factors in type 1 cardiorenal syndrome in children with congenital heart disease: a retrospective cohort study". *BMC Cardiovascular Disorders* 26, article 277 (2026). DOI: [10.1186/s12872-026-05616-z](https://doi.org/10.1186/s12872-026-05616-z). Europe PMC: [PMC13041141](https://europepmc.org/article/PMC/PMC13041141).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `12872_2026_5616_MOESM2_ESM.csv` (Supplementary Material 2) has 124 rows and ten columns: `Patient_ID` (P001 to P124), `Group` (AKI or Control), `Age_days`, `Gestational_age_weeks`, `Birth_weight_g`, `Sex`, `ICU_days`, `Hospital_days`, `Mortality_ICU`, `Sepsis`. The sheet lists the 50 controls (P075 to P124) first, then the 74 AKI patients (P001 to P074). It is copied here unchanged as `BMC-Cardiovascular-Disorders-2026-PMC13041141-10.1186--s12872-026-05616-z-neonatal-aki-cohort.csv`.
@@ -187,7 +191,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding). "This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
